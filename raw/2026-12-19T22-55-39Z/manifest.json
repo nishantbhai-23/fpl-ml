@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-19T22:55:39.293658+00:00",
+  "completed_at": "2026-12-19T22:55:39.474554+00:00",
+  "run_directory": "2026-12-19T22-55-39Z",
+  "include_players": false,
+  "gameweek": {
+    "current_event": 16,
+    "next_event": 17,
+    "next_deadline": "2026-12-26T11:00:00Z"
+  },
+  "counts": {
+    "ok": 2,
+    "failed": 0
+  },
+  "entries": [
+    {
+      "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+      "status": 200,
+      "path": "bootstrap-static.json.gz",
+      "bytes": 1835176,
+      "sha256": "38483c455dcc66147a68333768c535d79043902f523a1872034201c60bfb7f34"
+    },
+    {
+      "url": "https://fantasy.premierleague.com/api/fixtures/",
+      "status": 200,
+      "path": "fixtures.json.gz",
+      "bytes": 472741,
+      "sha256": "5a9b995d454de822b337369eb7d36eb4a11f7f8fda0693cc72746f396aa5ffd0"
+    }
+  ]
+}
