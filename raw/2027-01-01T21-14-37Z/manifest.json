@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "captured_at": "2027-01-01T21:14:37.593170+00:00",
+  "completed_at": "2027-01-01T21:14:37.811704+00:00",
+  "run_directory": "2027-01-01T21-14-37Z",
+  "include_players": false,
+  "gameweek": {
+    "current_event": 19,
+    "next_event": 20,
+    "next_deadline": "2027-01-05T18:00:00Z"
+  },
+  "counts": {
+    "ok": 2,
+    "failed": 0
+  },
+  "entries": [
+    {
+      "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+      "status": 200,
+      "path": "bootstrap-static.json.gz",
+      "bytes": 1870778,
+      "sha256": "e5b39287c994362f855bc352f2aaf1ca9457bd8afed851422666aebd87af2802"
+    },
+    {
+      "url": "https://fantasy.premierleague.com/api/fixtures/",
+      "status": 200,
+      "path": "fixtures.json.gz",
+      "bytes": 531679,
+      "sha256": "4aadb7c3d0359e80d6ec862676e4a2b85ab3c5f4e98e57d29210d161a3c60917"
+    }
+  ]
+}
